@@ -6,7 +6,7 @@
 複数の都道府県にまたがる放送区域をもつ局の番組は2重3重に取得される可能性があります。（関東広域圏など）
 
 ## 例
-`ruby -a hokkaido,aomori,iwate,miyagi,bs,cs KEYWORD`
+`ruby -a hokkaido,aomori,iwate,miyagi,bs KEYWORD`
 
 ## 指定可能な引数
 * hokkaido
@@ -57,4 +57,3 @@
 * kagoshima
 * okinawa
 * bs
-* cs
