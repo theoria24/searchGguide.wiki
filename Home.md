@@ -8,7 +8,14 @@ Welcome to the `searchGguide` wiki!
 `ruby main.rb -a PREF1,PREF2,... KEYWORD`
 
 ## 設定可能な引数
-### `KEYWORD`（必須）
+### `-i`, `--interactive` オプション
+対話モードで起動。
+
+対話モードの場合、`-d`以外のオプションは無効。
+
+[[詳細|対話モード]]
+
+### `KEYWORD`（`-i`オプションを指定しない場合必須）
 検索ワードを指定 [[詳細|Keyword]]
 
 ### `-a`, `--area` オプション
